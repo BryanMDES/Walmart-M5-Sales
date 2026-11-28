@@ -1,0 +1,7 @@
+data/
+*.zip
+.venv/
+__pycache__/
+*.pyc
+*.csv
+.claude/
